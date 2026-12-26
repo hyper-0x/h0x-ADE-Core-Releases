@@ -2,15 +2,15 @@
   <img src="assets/hyperox.png" alt="Hyper-0x" width="120">
 </p>
 
-<h1 align="center">Hyper-0x core</h1>
+<h1 align="center">Hyper-0x ADE core</h1>
 
 <p align="center">
-  <b>The background engine of Hyper-0x.</b><br>
+  <b>The background engine of Hyper-0x ADE.</b><br>
   It keeps every agent terminal alive, even when the Hyper-0x window is closed, and powers phone and Telegram control and connections to other machines.
 </p>
 
 <p align="center">
-  <a href="https://github.com/hyper-0x/h0x-ADE-Releases"><b>Hyper-0x app</b></a> ·
+  <a href="https://github.com/hyper-0x/h0x-ADE-Releases"><b>Hyper-0x ADE app</b></a> ·
   <a href="https://app.hyper0x.org"><b>Website</b></a> ·
   <a href="https://app.hyper0x.org/docs/"><b>Documentation</b></a> ·
   <a href="https://www.linkedin.com/company/hyper-0x"><b>LinkedIn</b></a> ·
